@@ -1,0 +1,134 @@
+{
+  "schema_version": "1.0",
+  "case_id": "LP728",
+  "update_date_kst": "2026-12-13",
+  "publication": {
+    "status": "manual_registration_ready_not_uploaded",
+    "target_directory": "2026-12-13-CONSTITUTIONAL-COURT-CHILD-RIGHTS/",
+    "baseline_main_commit": "ae023bc39935bde376018dc3540b962a01b4fc8d",
+    "repository": "https://github.com/pupiloo70-debug/LP728-",
+    "existing_records_preserved": true
+  },
+  "decision": {
+    "identifier": "2023헌바420",
+    "court": "헌법재판소",
+    "date": "2026-04-29",
+    "panel": {
+      "unanimous": true,
+      "judge_count": 9,
+      "presiding": "김상환",
+      "judges": [
+        "김상환",
+        "김형두",
+        "정정미",
+        "정형식",
+        "김복형",
+        "조한창",
+        "정계선",
+        "마은혁",
+        "오영준"
+      ]
+    },
+    "related_case_in_decision": "서울고등법원 2022누73101",
+    "outcome": "합헌",
+    "operative_scope": "감염병의 예방 및 관리에 관한 법률 제71조 제1항 제3호 중 제24조에 따라 예방접종을 받은 사람이 그 예방접종으로 인하여 사망하였을 때에 관한 부분",
+    "official_court_summary_url": "https://ccourt.go.kr/site/kor/ex/bbs/View.do?bcIdx=4265785&cbIdx=1098",
+    "official_reporter": {
+      "volume": 38,
+      "part": 1,
+      "printed_pages": [
+        439,
+        446
+      ],
+      "url": "https://law.ccourt.go.kr/common/files/Download.do?cfGroup=LITE&cfIdx=CF00021043&cfRename=eac1491d-e66d-4d0f-bde1-a253ea15b480.pdf"
+    },
+    "public_copy": {
+      "file": "2023HEONBA420-PUBLIC.pdf",
+      "url": "https://sgp-qsv-archive.pupiloo70.chatgpt.site/records/lp728/constitutional-review-20261018/originals/constitutional-decision-20260429.pdf",
+      "pdf_pages": 10,
+      "bytes": 3534352,
+      "sha256": "ef82073b0805a31e8b8e17cc66a0a3e13fc80e12cfbb7b80eb7cf4d09969b808",
+      "disclosure": "개인정보를 가린 기존 공개본. 자택 주소와 일부 이름·서명 등이 가려져 있으며 비공개 원본을 포함하지 않는다.",
+      "redaction_audit": "10쪽 시각 점검과 파일 구조 검사에서 페이지당 합성 이미지 1개, 주소 텍스트층·가림 주석·첨부 파일 없음. 이 공개 파일에서 가려진 주소의 복구 경로를 찾지 못했다. 다른 파일은 이 결론의 범위가 아니다."
+    }
+  },
+  "court_findings": [
+    {
+      "public_pdf_page": 5,
+      "official_reporter_page": 443,
+      "summary": "보상 대상 한정만으로 생명권 및 부모의 자녀교육권이 제한된다고 보기 어렵다며 그 부분을 더 심사하지 않았다.",
+      "quoted_text": "그 보상 대상을 한정하고 있다는 사정만으로 위 기본권들에 대한 제한이 발생한다고 보기는 어렵다. 따라서 이 부분 주장에 관하여는 더 나아가 살피지 아니한다."
+    },
+    {
+      "public_pdf_pages": [
+        5,
+        6,
+        7
+      ],
+      "official_reporter_pages": [
+        443,
+        444
+      ],
+      "state_level_compulsion_excerpt": "필수예방접종의 시행은 국가 차원에서 사실상 강제되고 있다고 할 수 있다.",
+      "state_responsibility_excerpt": "해당 예방접종의 강제에 따른 국가의 합당한 책임을 이행하는 것",
+      "summary": "동일한 질병의 예방접종으로 사망한 사람의 유족은 본질적으로 동일 집단이라고 보았지만, 공중보건상 필요·재정 여건·국가 차원의 사실상 강제성 등으로 법정 필수예방접종을 보상 범위로 정한 것을 합리적이라고 보았다."
+    },
+    {
+      "public_pdf_page": 3,
+      "summary": "결정문 사건개요에는 서울고등법원이 2023년 11월 30일 장티푸스 반려처분만 취소하고 나머지 청구를 기각했다고 기재되어 있다. 이는 개별 백신 인과관계나 보상 지급 확정과 다르다."
+    }
+  ],
+  "not_determined_by_this_decision": [
+    "LP728 개별 의학적 인과관계 및 사망 원인",
+    "학교·접종기관 등의 개별 책임",
+    "부검 조직 폐기 경위 및 독립 재검증 가능성"
+  ],
+  "family_position": {
+    "attribution": "강숙경 · 필자 및 청구인",
+    "article_url": "https://sgp-qsv-archive.pupiloo70.chatgpt.site/news/2026-12-13-child-rights-constitutional-decision/",
+    "addendum_url": "https://sgp-qsv-archive.pupiloo70.chatgpt.site/news/2026-12-13-child-rights-constitutional-decision/#author-addendum",
+    "points": [
+      "접종과 사망의 인과관계를 주장한다. 이 주장과 국가가 어떤 원자료로 독립적으로 조사·검증했는지는 별개의 쟁점이다.",
+      "국가기관의 자료 통제와 증거 소실에 대한 설명책임을 요구한다. 검증 기회의 상실을 유족의 입증 실패 또는 인과성 부정의 근거로 돌려서는 안 된다.",
+      "아동의 생명권·건강권·실질적 선택권과 공적 교육기관의 접종 요구, 피해구제의 사각지대를 국제 아동인권 기준으로 검토할 것을 요청한다."
+    ]
+  },
+  "open_verification_tasks": [
+    "국과수 부검 조직의 보유·폐기 경위와 남은 원자료·재검경 가능성 확인",
+    "질병청 심의 문서의 사실오인 및 허위 기재 의혹에 대해 작성·근거 기록의 대조",
+    "사실조회에 회신한 익명 의사 의견의 작성·자료 검토 범위와 감정서로 취급된 경위 확인",
+    "학교의 접종 요구, 선택·유예 고지 및 실질적 피해구제 접근성 확인"
+  ],
+  "related_report": {
+    "title": "한결이·호준이: 아이들이 남긴 마지막 증거",
+    "date": "2026-11-06",
+    "official_project_url": "https://sgp-qsv-archive.pupiloo70.chatgpt.site/reports/2026-11-06-independent-autopsy-review/",
+    "blog_reference_url": "https://m.blog.naver.com/pupilteacher/224466971030",
+    "blog_link_scope": "작성자가 제공한 관련 글. 네이버 페이지 제목은 2026년 11월 5일 서울행정법원 B219호 참관 기록이며, 공식 보고서 사본으로 보지 않음.",
+    "language_editions": [
+      {
+        "language": "ko",
+        "verify_pdf_pages": 6,
+        "url": "https://sgp-qsv-archive.pupiloo70.chatgpt.site/reports/2026-11-06-independent-autopsy-review/documents/last-evidence-ko-summary-20261106.pdf"
+      },
+      {
+        "language": "en",
+        "verify_pdf_pages": 9,
+        "url": "https://sgp-qsv-archive.pupiloo70.chatgpt.site/reports/2026-11-06-independent-autopsy-review/documents/last-evidence-en-summary-20261106.pdf"
+      }
+    ],
+    "official_submission": "공개 검토 초안 · 공식 미제출(보고서 공개 페이지 표기). 이번 업데이트에서 외부 발송 없음.",
+    "case_separation": "두 사건의 증거와 개별 책임 판단을 혼합하지 않음"
+  },
+  "operating_constraints": {
+    "axioms": "AX-01~10 불변",
+    "r3_interpretation": "2026-11-30 ADONIS-REFUSAL-01 유지",
+    "new_axiom_conflicts": "approval_on_hold",
+    "civic_trace_active": "0.4.5",
+    "civic_trace_0_4_6": "on_hold",
+    "score": null,
+    "total_score": null,
+    "final_approval": "R3"
+  },
+  "statement": "Constitutionality does not establish moral legitimacy. Judicial closure does not establish evidentiary closure."
+}
