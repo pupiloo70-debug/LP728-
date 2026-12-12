@@ -1,4 +1,4 @@
-# LP728 — 유족의 원자료 검증권과 고통의 기록
+ㅕ# LP728 — 유족의 원자료 검증권과 고통의 기록
 
 **인과성을 입증하라고 하기 전에, 인과성을 검증할 수 있는 원자료를 달라.**
 
@@ -82,3 +82,35 @@ AI와 검토자는 [사건별 기계판독 색인](case-reading-index-20261020.j
 각 자료에 사건 ID·소송/재심의 구분·문서 ID·작성/제출/확인일·출처·열람 범위·공개 범위·남은 질문을 연결합니다. 공식 서면의 존재와 그 안의 주장 확정을 구분하고, 제출·접수·기관 조치 영수증은 별도 기록합니다. 비공개 의료·소송 원본과 개인정보는 새로 올리지 않았습니다. ADONIS-VOS에는 공개 색인·요구사항만 연결하며 실제 사건 자료를 공개 시험 데이터로 사용하지 않습니다.
 
 이전 기록은 보존하고 후속 정정으로 연결합니다. 이 업데이트는 법원 판단·형사책임 확정·거버넌스 신규 승인이 아닙니다.
+
+
+
+## 2026년 12월 13일 — 헌법재판소 결정 및 국제 아동인권 문제 제기
+
+- 사건번호: 2023헌바420
+- 선고일: 2026-04-29
+- 결정: 재판관 9명 전원일치 합헌
+- 공개 주체: 강숙경 · 청구인 · SGP-QSV 공동 창립자 · R3 휴먼 의장
+
+### 공식 공개 자료
+
+- [SGP NEWS 기사 전문 및 필자 덧붙임](2026-12-13-CONSTITUTIONAL-COURT-CHILD-RIGHTS/LP728-UPDATE-20261213.md)
+- [AI 열람용 사건 업데이트 JSON](2026-12-13-CONSTITUTIONAL-COURT-CHILD-RIGHTS/LP728-UPDATE-20261213.json)
+- [헌법재판소 결정문 공개본 PDF 10쪽](2026-12-13-CONSTITUTIONAL-COURT-CHILD-RIGHTS/2023HEONBA420-PUBLIC.pdf)
+- [SHA256 무결성 기록](2026-12-13-CONSTITUTIONAL-COURT-CHILD-RIGHTS/SHA256SUMS)
+
+### 관련 국제 아동인권 및 독립 검증 보고서
+
+- [SGP NEWS 공식 홈페이지 기사](https://sgp-qsv-archive.pupiloo70.chatgpt.site/news/2026-12-13-child-rights-constitutional-decision/)
+- [2026년 11월 6일 한결이·호준이 독립 부검 검증 보고서](https://sgp-qsv-archive.pupiloo70.chatgpt.site/reports/2026-11-06-independent-autopsy-review/)
+- [관련 네이버 블로그 기록](https://m.blog.naver.com/pupilteacher/224466971030)
+
+헌법재판소의 합헌 결정은 LP728의 사망 원인과 의학적 인과관계, 개별 기관의 책임에 대한 검증 완료를 의미하지 않는다.
+
+유족은 독립 조사, 원자료 접근, 국가의 설명책임, 공적 사과 및 실질적 구제를 계속 요구한다.
+
+**Constitutionality does not establish moral legitimacy. Judicial closure does not establish evidentiary closure.**
+
+기존 공개 판본과 역사적 기록은 보존한다. 이번 업데이트는 추가형 공개 기록이며 기존 사건자료를 대체하지 않는다.
+
+AX-01~10 불변. 피해자 원점 권리와 독립 검증권을 유지한다.
